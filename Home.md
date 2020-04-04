@@ -8,8 +8,8 @@ Arudino MEGA & Arduino Nano microcontroler, Pixy2, HiTechnic IR Seeker V2.
 ### Software
 C++, Git.
 ## Wiki Pages
-* [Programming](link)
-* [Electronics](link)
-* [Mechanics](link)
+* [Programming](Programming)
+* [Electronics](Electronics)
+* [Mechanics](Mechanics)
 ## Contact
 [Facebook](https://www.facebook.com/RoBorregos/)
