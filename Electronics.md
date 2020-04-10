@@ -1,16 +1,20 @@
 # [Electronics] (Area of development title)
 ## Overview
-What does the area do/purpose? Tech used?
--
+Main pcb design and sensors of the robot.
+##Tech Used
+EasyEda.
 ## Block Diagram
 Abstraction of the components/modules of the complete PCB
 -
 ## [Power supply module] module
-Small description of what the module does, power specifications, etc.
--
+We use a battery with 12V and distribute in two parts of the robot, motors and the logic part. 
+* 
+* 
+
 ### Schematic diagram
 Image of schematic module
 [![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+
 ### Electronic components
 Resistances, ATMega, terminals, you can put it as a list too
 -
@@ -29,8 +33,7 @@ Image of PCB layout
 Image of PCB
 [![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
 ## Additional modifications and improvements
-Additional modifications when assembling or that were not planned in the PCB design/improvements.
--
+We find in the physical pcb that one net had been overlapping so, we cut this net for prevent more electrical short in our PCB.
 ## References/Support links
 Tutorials you followed, links to git
 -
