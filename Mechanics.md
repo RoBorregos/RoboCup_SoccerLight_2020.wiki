@@ -1,6 +1,6 @@
 # [Mechanics] (Area of development title)
 ## Overview
-This part of the wiki is made ti explain de mechanical design of the robot, the construction of the robot
+This part of the wiki is made to explain de mechanical design of the robot, the construction of the robot and the materials required to build the robot. It describes the function of the main machanical part of the design.
 ## Tech and materials used
 SolidWorks, 3D printing software, PLA, MDF, screws, laser cut machine.
 ## Chasis
