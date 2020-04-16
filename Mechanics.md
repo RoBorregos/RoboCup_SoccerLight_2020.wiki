@@ -1,8 +1,8 @@
 # [Mechanics] (Area of development title)
 ## Overview
-What does the area do? Purpose?
+This part of the wiki is made ti explain de mechanical design of the robot, the construction of the robot
 ## Tech and materials used
-SolidWorks, 3D printing software, acrylic, PLA, NinjaFlex
+SolidWorks, 3D printing software, PLA, MDF, screws, laser cut machine.
 ## Chasis
 ### Overview
 Description of the part and its independent and dependent function to the rest of the robot
