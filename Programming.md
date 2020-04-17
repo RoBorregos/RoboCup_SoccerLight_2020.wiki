@@ -21,12 +21,12 @@ Logic allows the robot to track the ball and score while staying in the field.
 ```c++
   switch(InfraredBall.Direction){
     case 1: 
-      // Move back Left.
+      Advance in direction 180°
       break;
-    case 3: 
-      // Move Front Left.
+    case 2: 
+      Advance in direction -150°
       break;
-  }
+    ...
 ```
 
 ## Instalation Requirements
