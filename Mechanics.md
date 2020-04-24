@@ -5,7 +5,8 @@ This part of the wiki is made to explain de mechanical design of the robot, the 
 SolidWorks, 3D printing software, PLA, MDF, screws, laser cut machine.
 ## Assembly
 ### Lower Base
-Description of the part and its independent and dependent function to the rest of the robot
+Description of the part and its independent and dependent function to the rest of the robot 
+![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Lower%20Base%20Final.jpg)
 ### Ring
 Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
 ### Upper Base
