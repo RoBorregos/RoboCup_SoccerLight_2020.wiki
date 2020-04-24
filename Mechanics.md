@@ -14,6 +14,8 @@ This base has a radius of 107.5 mm and a ball-capturing zone of 27 mm. It was de
 ![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Lower%20Base%20Final.jpg)
 ### Ring
 This base was designed to give the robot better stability due to its height and its very low weight, as well as more protection for when it is hit and also to place the battery, this so that the battery is as low as possible to also give better stability to the robot. This base has a radius of 107.5 mm and a ball-capturing zone of 27 mm.
+#### Image of the Ring
+![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Anillo%20Final.jpg)
 ### Upper Base
 A description of the components found, how they are coupled and details about the wiring, as well as how it gets controlled
 ### Motor Mount
