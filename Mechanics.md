@@ -1,14 +1,14 @@
-# [Mechanics] (Area of development title)
+
 ## Overview
 This part of the wiki is made to explain de mechanical design of the robot, the construction of the robot and the materials required to build the robot. It describes the function of the main machanical part of the design.
 ## Tech and materials used
 SolidWorks, 3D printing software, PLA, MDF, screws, laser cut machine.
-## Chasis
-### Overview
+## Assembly
+### Lower Base
 Description of the part and its independent and dependent function to the rest of the robot
-### Pieces
+### Ring
 Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
-### Electronic components & software
+### Upper Base
 A description of the components found, how they are coupled and details about the wiring, as well as how it gets controlled
 Images of the assembled part in the CAD Software
 [![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
