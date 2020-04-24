@@ -5,7 +5,7 @@ This part of the wiki is made to explain de mechanical design of the robot, the 
 SolidWorks, 3D printing software, PLA, MDF, screws, laser cut machine.
 ## Assembly
 ### Lower Base
-Description of the part and its independent and dependent function to the rest of the robot. 
+This base was designed to place 3 motors, with an angle of 120 degrees between each one, so that the robot would have the best movement. It was also designed to place 3 large PCB sensors and 2 smaller ones in positions suitable for detecting white lines. All the innesecarious space was analyzed and cut as long as it did not affect the structure of the robot, this in order to reduce the weight. 
 #### Image of the finished part.
 ![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Lower%20Base%20Final.jpg)
 ### Ring
