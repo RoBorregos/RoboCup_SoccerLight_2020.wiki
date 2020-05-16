@@ -17,13 +17,8 @@ This base was designed to give the robot better stability due to its height and 
 #### Image of the Ring
 ![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Anillo%20Final.jpg)
 ### Upper Base
-A description of the components found, how they are coupled and details about the wiring, as well as how it gets controlled
-### Motor Mount
 
-### Base Supports
-
-
-Images of the finished part
+This base has a radius of 107.5 mm and a ball-capturing zone of 27 mm. It was designed to place the BNO, the Seeker, the Pixy, as well as the swiches and led lights needed for the robot to work. All unnecessary space was trimmed to reduce the weight of the robot as much as possible.
 
 ## 3D Pieces
 ### Seeker Support
@@ -35,8 +30,3 @@ A description of the components found, how they are coupled and details about th
 
 
 ##### (Images of the finished part)
-
-## Additional modifications and improvements
-Additional modifications when assembling or that were not planned in the CAD design. Things to improve.
-## References/Support links
-Tutorials you followed, links to git or materials
