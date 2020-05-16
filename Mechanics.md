@@ -24,7 +24,9 @@ This base has a radius of 107.5 mm and a ball-capturing zone of 27 mm. It was de
 These are the different 3D pieces necessary for a better operation and movement of the robot.
 ### Seeker Support
 Support made to be placed turned upside down in the Upper Base for better detection of the ball.
-### PIXY Holder
+### PIXY Support
 Support made to find the best goal detection angle.
+#### Image of the Pixy Support.
+![labeling](https://github.com/RoBorregos/RoboCup_SoccerLight_2020/blob/master/Mechanics/Soporte%20PIXY%20Assembly.jpg)
 
 
