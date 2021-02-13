@@ -29,7 +29,7 @@ Logic allows the robot to track the ball and score while staying in the field.
     ...
 ```
 
-## Instalation Requirements
+## Installation Requirements
 Arduino MEGA & Nano
 ## Additional modifications and improvements
 Increase testing to ensure coordination of sensors.
